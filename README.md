@@ -1,53 +1,44 @@
- Salut, moi c'est Laetitia 👋
+<div align="center">
 
-- 🎓 actuellement étudiante en conception et developpe,ent d'application.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Laetitia%20Maelle&fontSize=50&fontColor=ffffff" alt="Laetitia Maelle" width="100%" />
 
-- 🧠 J'aime comprendre les choses en profondeur avant de les utiliser — la rigueur d'abord, la vitesse ensuite
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=650&lines=%C3%89tudiante+en+d%C3%A9veloppement+d'applications;Comprendre+avant+de+coder;La+rigueur+d'abord%2C+la+vitesse+ensuite" alt="Présentation animée" />
 
----
+</div>
 
- 🔭 Ce sur quoi je travaille en ce moment
+## 👋 Salut, moi c'est Laetitia !
 
-- **FixBug** — plateforme de gestion des bugs avec correction du code assistée par IA 
-- **navigateur-ia** — une app où Gemini interprète du langage naturel pour piloter un navigateur
-
----
-
-### 🛠️ Stack technique
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+- 🎓 Étudiante en **conception et développement d'applications**
+- 🧠 J'aime comprendre les choses en profondeur avant de les utiliser
+- 💡 Je transforme des idées en applications web complètes, du backend à l'interface
 
 ---
 
-### 🚀 Projets
+## 🛠️ Ma boîte à outils
 
-**[FixBug]([lien-vers-le-repo](https://github.com/laetitiamaelle/fixbug))**
-Plateforme de gestion de bugs full-stack : backend NestJS + PostgreSQL/Prisma, frontend Next.js avec un espace de travail développeur (WebContainer, Monaco Editor, xterm.js), agent IA via OpenRouter ,gemini,grok,mistral.
+### Langages
+<img src="https://skillicons.dev/icons?i=js,ts,java,cpp,python" alt="JavaScript, TypeScript, Java, C++, Python" />
 
-**[navigateur-ia]([lien-vers-le-repo](https://github.com/laetitiamaelle/navigateur-ia))**
-Application Next.js où l'IA (Gemini) interprète des instructions en langage naturel pour exécuter des actions dans le navigateur — système d'onglets, affichage iframe.
+### Frameworks et bibliothèques
+<img src="https://skillicons.dev/icons?i=nestjs,nextjs,react,angular,django" alt="NestJS, Next.js, React, Angular, Django" />
 
-**[Votify]([lien-vers-le-repo](https://github.com/laetitiamaelle/votify_frontend))**
-Plateforme de vote électronique déployée en production (Django REST Framework + Angular 21). Frontend complet à trois rôles (électeur, administrateur, super-administrateur), auth JWT, navigation par signals.
+### Bases de données et outils
+<img src="https://skillicons.dev/icons?i=postgres,mysql,prisma,git" alt="PostgreSQL, MySQL, Prisma, Git" />
 
+---
 
+<div align="center">
 
+## 🚀 Envie de voir ce que je construis ?
 
-### 💡 Ma philosophie
+Mes dépôts parlent pour moi. Viens découvrir les projets sur lesquels j'ai travaillé !
 
-Comprendre avant de coder. Un outil bien maîtrisé vaut mieux que dix outils utilisés à moitié.
+[![Découvrir mes projets](https://img.shields.io/badge/D%C3%A9couvrir_mes_projets-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/laetitiamaelle?tab=repositories)
+
+---
+
+> **« Un outil bien maîtrisé vaut mieux que dix outils utilisés à moitié. »**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="" width="100%" />
+
+</div>
